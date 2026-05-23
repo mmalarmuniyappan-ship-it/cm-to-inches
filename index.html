@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<style>
+  *{
+    margin: 0;
+    padding: 0;
+   font-family: Arial, Helvetica, sans-serif;
+  }
+  body{
+    background-color: chocolate;
+    text-align: center;
+    align-items: center;
+    height:100vh;
+    margin:0;
+    display: flex;
+    justify-content: center;
+  }
+  .formbox,h1{
+    color: darkgrey;
+    align-items: center;
+  }
+  .formbox{
+    background-color:blue;
+    width:25 %;
+  }
+  .formbox,input{
+    padding: 10px;
+    border-radius:10px;
+    padding: 10px;
+    border-radius: solid red;
+    margin-top: 15px;
+  }
+  #convert{
+    background-color: chartreuse;
+    cursor: pointer;
+    border-radius: 10px;
+    padding: 5px;
+  }
+  #convert:hover{
+    background-color:purple;
+  }
+  #output{
+    color: palegreen;
+    margin-top: 15px;
+  }
+</style>
+ // cm convert to inches//
+<body>
+  <div class="formbox">
+    <h1>convert cm to inches</h1>
+    <input type="number" id="valuebox" placeholder="enter your value"> <br><br>
+    <button id="convert" onclick="convetvalue()">changevalue</button>
+    
+
+    <p id="output"></p>
+</div>
+ 
+    <script>
+      function convetvalue(){
+        let x=document.getElementById("valuebox").value 
+        let inches=x/2.54;   
+         document.getElementById("output").innerHTML= "answer"+inches.toFixed(2);
+  
+      }
+    </script>
+
+
+
+
+</body>
+</html>
